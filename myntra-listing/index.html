@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Myntra Product Listing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Myntra Listing Tool</h1>
+</header>
+
+<div class="controls">
+  <input type="text" id="searchInput" placeholder="Search products">
+
+  <select id="categoryFilter">
+    <option value="all">All Categories</option>
+    <option value="Men">Men</option>
+    <option value="Women">Women</option>
+  </select>
+
+  <select id="sortPrice">
+    <option value="">Sort By</option>
+    <option value="low">Price: Low → High</option>
+    <option value="high">Price: High → Low</option>
+  </select>
+
+  <div class="range-box">
+    <input type="range" id="priceRange" min="0" max="3000" value="3000">
+    <span id="priceValue">₹3000</span>
+  </div>
+</div>
+
+<div class="product-grid" id="productGrid"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
